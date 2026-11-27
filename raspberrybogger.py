@@ -12,13 +12,13 @@ def create_food(snake):
 direction = (1,0)
 def Change_direction(event):
     global direction
-    if event.direction=="Up" and direction != (0,1):
+    if event.direction=="up" and direction != (0,1):
         direction=(0,-1)
-    elif event.direction=="Down" and direction !=(0,-1):
+    elif event.direction=="down" and direction !=(0,-1):
         direction=(0,1)
-    elif event.direction=="Left" and direction !=(1,0):
+    elif event.direction=="left" and direction !=(1,0):
             direction=(-1,0)
-    elif event.direction=="Right" and direction !=(1,0):
+    elif event.direction=="right" and direction !=(1,0):
             direction=(1,0)
             
 sense.stick.direction_any= Change_direction
